@@ -1,0 +1,10 @@
+{
+  "metadata": {
+    "project": "ai-assisted-cefr-assessment-pipeline",
+    "date": "2026-12-29",
+    "target_level": "CEFR A2+/B1 (Turkish High School Prep Class)",
+    "platform": "LLM / Generative AI (Human-in-the-Loop)"
+  },
+  "v1_initial_prompt": "Write a reading text and 5 multiple-choice questions for high school prep class students about technology.",
+  "v2_revised_prompt": "You are an EFL assessment specialist. Write a 220-260 word reading passage on 'Digital Habits of Teenagers' at CEFR A2+/B1 level. Generate 5 multiple-choice items aligned with: (1) main idea, (2) specific detail, (3) inference, (4) vocabulary in context, (5) vocabulary in context. Use 4 options (A-D) of similar length, avoid 'all/none of the above', balance correct answers across A-D, and return valid JSON with passage, target_words, and items (question, options, answer, rationale, objective)."
+}
