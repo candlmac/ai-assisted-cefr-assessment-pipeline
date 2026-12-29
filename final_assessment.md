@@ -1,65 +1,102 @@
-# Final Assessment Package: Reading & Contextual Vocabulary (CEFR A2+/B1)
+# Final Assessment: Reading and Contextual Vocabulary (CEFR A2+/B1)
 
-- **Course / Level:** High School Preparatory Class (English)
-- **Target Proficiency:** CEFR A2+/B1 (transition)
-- **Focus:** Reading comprehension and contextual vocabulary
-- **Workflow Stage:** Human-in-the-Loop final version (post-LLM draft and Python quality check)
+- **Level:** High school preparatory class (English)
+- **Theme:** Digital Habits of Teenagers
+- **Source draft:** Gemini output for prompt v2, 29 December 2026 (`gemini_raw_output.json`)
+- **Revision:** suggestions and drafting by Claude (Anthropic), reviewed by İsmet
+- **Status:** not piloted
 
-## Student Instructions
-Read the passage below carefully (estimated time: 10 minutes). Answer all five multiple-choice questions by selecting the single best option (A, B, C, or D). Do not use dictionaries or translation tools during the task.
+---
 
-## Reading Passage: Digital Habits of Teenagers
-Many teenagers today spend hours every day on smartphones and social media. Short videos can make it hard to focus on long chapters, yet digital tools also help students join study groups, translate unfamiliar idioms, and practice pronunciation. Finding a healthy balance is **essential** so screens support learning instead of **replacing** deep reading.
+## Student version
 
-In many schools, teachers now combine printed texts with short audio clips and shared vocabulary boards. Students who set clear screen limits often report less fatigue during exam weeks and better recall of key terms. However, constant notifications still interrupt **sustained** attention, especially when learners switch between apps every few minutes. A practical **strategy** is to read a paragraph first, note unknown words in context, and check meaning only after forming a guess.
+**Instructions:** Read the text. Answer Questions 1 to 5 by choosing one option. Answer Question 6 in one or two sentences. Do not use a dictionary or translation tool. Suggested time: 15 minutes.
 
-## Multiple-Choice Items
+### Digital Habits of Teenagers
 
-1. **Main Idea:** What is the main message of the passage?
-   - A) Smartphones should be banned in all schools.
-   - B) Digital tools carry trade-offs, so balanced habits matter for learning.
-   - C) Teenagers no longer read books in print.
-   - D) Video apps are more effective than teachers.
+Today, smartphones and tablets are a normal part of daily life for most teenagers. Many young people reach for their phones as soon as they wake up. Before getting out of bed, they check their messages, watch short videos, and scroll through social media. During school breaks, they often send photos to friends or listen to music on their headphones. In the evening, screens continue to play a major role, as teenagers use laptops to finish homework, play online games, or chat with classmates.
 
-2. **Specific Detail:** According to the passage, what do students who set clear screen limits often experience?
-   - A) Higher exam anxiety
-   - B) Less fatigue and better recall of key terms
-   - C) Faster typing speeds
-   - D) Fewer group assignments
+Although digital tools offer clear **benefits**, spending too much time online can create problems. Teachers and parents often notice that students feel tired in the morning because they stay up late watching videos. In addition, constant notifications can easily **interrupt** teenagers while they are trying to study. This makes it harder for them to focus on important tasks and remember new information.
 
-3. **Inference:** Which learner is most likely following the passage's advice?
-   - A) A student who checks every word in a translator before finishing a sentence
-   - B) A student who keeps notifications on during a 45-minute study block
-   - C) A student who guesses a word's meaning from context before verifying it
-   - D) A student who avoids all digital tools even for pronunciation practice
+Fortunately, many teenagers are beginning to understand these challenges and want to build healthier habits. Some decide to turn off their notifications during homework time, while others keep their phones in another room at night to sleep better. A growing number of teens also try to limit their screen time by setting daily reminders on their devices. Young people need a good balance between online activities and offline life. With this balance, they can enjoy the advantages of technology without hurting their health, sleep, or school performance.
 
-4. **Vocabulary in Context:** In paragraph 1, **essential** is closest in meaning to:
-   - A) optional
-   - B) necessary
-   - C) expensive
-   - D) temporary
+### Questions
 
-5. **Vocabulary in Context:** In paragraph 2, **sustained** most nearly means:
-   - A) continuous
-   - B) accidental
-   - C) whispered
-   - D) delayed
+**1. What is the main idea of the text?**
 
-## Answer Key & Item Rationales
-- **1. B** — Summarizes both benefits and distractions, ending with balance.
-- **2. B** — Explicitly stated in paragraph 2 ("less fatigue during exam weeks and better recall").
-- **3. C** — Reflects the contextual guessing strategy described at the end of paragraph 2.
-- **4. B** — "Essential" in this context means vital/necessary for learning.
-- **5. A** — "Sustained attention" refers to ongoing, uninterrupted focus.
+- A) Constant notifications make it very hard for teenagers to study.
+- B) Teenagers rely on screens, but many are learning to use them well.
+- C) Many teenagers use their phones before they even get out of bed.
+- D) Screens are so harmful that teenagers should stop using them.
 
-## Analytic Rubric (Reading & Vocabulary Evidence)
+**2. According to paragraph 1, what do many teenagers do before getting out of bed?**
 
-| Criterion | Emerging (1) | Developing (2) | Proficient (3) | Advanced (4) |
-| :--- | :--- | :--- | :--- | :--- |
-| **Literal & Main Idea Comprehension** | Misses main idea and key details | Identifies partial details; main idea unclear | Accurate main idea and most details | Accurate main idea and all details with precision |
-| **Inference & Textual Support** | No valid inference | Makes unsupported guesses | Reasonable inference with minor gaps | Clear inference grounded in text clues |
-| **Contextual Vocabulary Use** | Frequent misinterpretation of target words | Uses context occasionally | Mostly accurate contextual inference | Consistent, accurate inference across items |
-| **Self-Monitoring & Accuracy** | Incomplete or inconsistent responses | Noticeable errors; limited checking | Mostly consistent; minor slips | Complete, well-calibrated responses |
+- A) They send photos to their school friends.
+- B) They play online games with classmates.
+- C) They finish their homework on a laptop.
+- D) They look at messages and watch videos.
 
-## Sample Student Feedback
-> *"Strong work spotting the main idea and using context for 'essential'. Next time, underline the exact sentence in the passage that supports your inference before locking in your answer."*
+**3. What can we infer about a student who turns off notifications during homework time?**
+
+- A) The student will probably focus better on the work.
+- B) The student will probably sleep longer at night.
+- C) The student wants to stop using social media forever.
+- D) The student does not like chatting with classmates.
+
+**4. In paragraph 2, the word "interrupt" is closest in meaning to:**
+
+- A) help someone finish a task quickly
+- B) teach someone a new skill online
+- C) stop someone from continuing an activity
+- D) remind someone to take a short break
+
+**5. In paragraph 2, the word "benefits" is closest in meaning to:**
+
+- A) good or helpful things you get
+- B) rules that users have to follow
+- C) tasks that take a very long time
+- D) mistakes that people often make
+
+**6. Which habit in paragraph 3 could help with a problem in paragraph 2? Explain in one or two sentences.**
+
+---
+
+## Teacher version
+
+### Answer key and rationales
+
+| Item | Objective | Key | Rationale |
+|---|---|---|---|
+| 1 | Main idea | B | Covers all three paragraphs. A and C are single details; D goes further than the text. |
+| 2 | Specific detail | D | Paragraph 1. A, B and C happen at school or in the evening. |
+| 3 | Inference | A | Notifications interrupt study, so turning them off should help focus. B belongs to a different habit; C and D are not supported. |
+| 4 | Vocabulary in context | C | "while they are trying to study" and "harder for them to focus". |
+| 5 | Vocabulary in context | A | "Although" contrasts benefits with problems. |
+
+### Question 6: acceptable answers (examples)
+
+- Turning off notifications during homework helps students focus, because messages do not stop their work.
+- Keeping the phone in another room at night helps students sleep, so they may feel less tired in the morning.
+
+Other answers are acceptable if the habit and the problem come from the text and match.
+
+### Analytic rubric for Question 6
+
+| Criterion | 0 | 1 | 2 |
+|---|---|---|---|
+| Problem (paragraph 2) | Missing or not from the text | Vague | Clearly named |
+| Habit (paragraph 3) | Missing or not from the text | From the text but does not fit the problem | From the text and fits the problem |
+| Explanation of the link | No explanation | General (for example, "it is good") | Explains how the habit reduces the problem |
+| Own words | Only copies the text | Mostly copied | Mainly own words, meaning is clear |
+
+Do not take points for grammar or spelling when the meaning is clear.
+
+### Scoring
+
+- Questions 1 to 5: 1 point each (0 to 5).
+- Question 6: rubric (0 to 8).
+- Report the two scores separately. There are no pilot data to justify a combined weighting or a cut score.
+
+### Sample feedback (illustrative, not from a real student)
+
+> You chose a habit that fits the problem well. Next time, add one sentence that explains how it helps, so your reader can see the link.
