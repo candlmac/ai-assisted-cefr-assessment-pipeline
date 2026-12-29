@@ -1,0 +1,18 @@
+{
+  "passage": "Many teenagers today spend hours every day on smartphones and social media. Short videos can make it hard to focus on long chapters, yet digital tools also help students join study groups, translate unfamiliar idioms, and practice pronunciation. Finding a healthy balance is essential so screens support learning instead of replacing deep reading.",
+  "target_words": ["essential", "replacing", "unfamiliar"],
+  "items": [
+    {
+      "objective": "main_idea",
+      "question": "What is the main message of the passage?",
+      "options": {
+        "A": "Smartphones should be banned in all schools.",
+        "B": "Digital tools carry both risks and benefits, so balance matters.",
+        "C": "Teenagers no longer read books.",
+        "D": "Video apps are better than teachers."
+      },
+      "answer": "B",
+      "rationale": "The final sentence highlights balancing screen use with deep reading."
+    }
+  ]
+}
