@@ -1,0 +1,69 @@
+{
+  "passage": "Today, smartphones and tablets are a normal part of daily life for most teenagers. From the moment they wake up, many young people check their messages, watch short videos, and scroll through social media before getting out of bed. During school breaks, they often send photos to friends or listen to music on their headphones. In the evening, screens continue to play a major role, as teenagers use laptops to finish homework, play online games, or chat with classmates.\n\nAlthough digital tools offer clear benefits, spending too much time online can create problems. Teachers and parents often notice that students feel tired in the morning because they stay up late watching videos. In addition, constant notifications can easily interrupt teenagers while they are trying to study. This makes it harder for them to focus on important tasks and remember new information.\n\nFortunately, many teenagers are beginning to understand these challenges and want to build healthier habits. Some decide to turn off their notifications during homework time, while others keep their phones in another room at night to sleep better. A growing number of teens also try to limit their screen time by setting daily reminders on their devices. By finding a better balance between online activities and offline life, young people can enjoy the advantages of technology without hurting their health, sleep, or school performance.",
+  "target_words": [
+    "interrupt",
+    "limit"
+  ],
+  "items": [
+    {
+      "question": "What is the main idea of the passage?",
+      "options": {
+        "A": "Schools should ban smartphones and tablets during class breaks.",
+        "B": "Teenagers use technology daily and are learning to balance it wisely.",
+        "C": "Parents are responsible for choosing which apps teenagers can use.",
+        "D": "Online games are the biggest reason students feel tired at school."
+      },
+      "answer": "B",
+      "rationale": "The passage describes teenagers' everyday technology use, outlines problems caused by excessive screen time, and concludes with how teens are building healthier habits to balance online and offline life.",
+      "objective": "Identify the main idea of a short informational text."
+    },
+    {
+      "question": "According to the passage, why do some teenagers keep their phones in another room at night?",
+      "options": {
+        "A": "To finish their evening homework on a laptop.",
+        "B": "To stop their friends from sending photos.",
+        "C": "To save battery power for the next morning.",
+        "D": "To get better sleep during the night."
+      },
+      "answer": "D",
+      "rationale": "Paragraph 3 explicitly states that some teenagers 'keep their phones in another room at night to sleep better.'",
+      "objective": "Locate a specific detail in a reading passage."
+    },
+    {
+      "question": "What can be inferred about teenagers who turn off their notifications while studying?",
+      "options": {
+        "A": "They are likely to concentrate better on their schoolwork.",
+        "B": "They no longer enjoy using social media with friends.",
+        "C": "They spend more time watching videos late at night.",
+        "D": "They prefer doing homework without using any laptops."
+      },
+      "answer": "A",
+      "rationale": "Paragraph 2 explains that constant notifications break focus and make studying harder; therefore, turning them off helps teenagers concentrate better.",
+      "objective": "Make a logical inference based on information in the text."
+    },
+    {
+      "question": "In paragraph 2, the word 'interrupt' is closest in meaning to:",
+      "options": {
+        "A": "help someone finish a task quickly",
+        "B": "teach someone a new skill online",
+        "C": "stop someone from continuing an activity",
+        "D": "remind someone to take a short break"
+      },
+      "answer": "C",
+      "rationale": "The context shows that constant notifications break teenagers' concentration 'while they are trying to study,' which matches stopping someone from continuing an activity.",
+      "objective": "Determine the meaning of an unfamiliar verb using context clues."
+    },
+    {
+      "question": "In paragraph 3, the word 'limit' is closest in meaning to:",
+      "options": {
+        "A": "keep within a fixed amount",
+        "B": "increase as much as possible",
+        "C": "forget about for a long time",
+        "D": "share equally with other people"
+      },
+      "answer": "A",
+      "rationale": "The phrase 'limit their screen time by setting daily reminders' indicates controlling or restricting the amount of time spent on devices.",
+      "objective": "Determine the meaning of an unfamiliar verb using context clues."
+    }
+  ]
+}
